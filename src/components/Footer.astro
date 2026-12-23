@@ -1,0 +1,19 @@
+---
+const jobPlatform = "linkedin";
+import Social from './Social.astro';
+---
+
+<footer>
+    <Social platform="twitter" username="astrodotbuild" />
+    <Social platform="github" username="nathangarciaf" />
+    <Social platform="youtube" username="astrodotbuild" />
+    <p>Check out my linkedin on <a href={`https://www.${jobPlatform}.com/in/nathan-garcia-freitas/`}>{jobPlatform}</a>!</p>
+</footer>
+
+<style>
+  footer {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+</style>
